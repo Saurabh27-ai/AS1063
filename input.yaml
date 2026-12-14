@@ -54,7 +54,7 @@ lens_model:
       range: [0.1, 0.7]
     pa:
       value: 0.0
-      range: [-80, 80.0]
+      range: [-45.0, 45.0]
   lens3:
     lens: ExternalEffects
     kappa: 0.0
